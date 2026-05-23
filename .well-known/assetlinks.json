@@ -3,6 +3,9 @@
   "target": {
     "namespace": "android_app",
     "package_name": "io.github.mortal_liu.twa",
-    "sha256_cert_fingerprints": ["B8:7F:D2:62:10:DA:F9:26:C4:48:D8:76:73:63:FA:70:0F:CB:BE:87:84:1E:55:E5:A7:F4:89:B5:31:ED:09:1D"]
+    "sha256_cert_fingerprints": [
+      "6B:E3:46:54:71:7C:5E:AF:E9:92:5D:F6:D7:BD:51:26:39:B7:49:53:B5:8B:62:F8:5E:04:1B:D0:4D:C7:E4:DF",
+      "B8:7F:D2:62:10:DA:F9:26:C4:48:D8:76:73:63:FA:70:0F:CB:BE:87:84:1E:55:E5:A7:F4:89:B5:31:ED:09:1D"
+    ]
   }
 }]
